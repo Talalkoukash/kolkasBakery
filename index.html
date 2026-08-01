@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>kolkas.bakery — Baked Fresh Daily</title>
+<meta name="description" content="kolkas.bakery — artisan breads, pastries and cakes baked fresh every morning. Browse the menu and order online.">
+<meta name="theme-color" content="#027264">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍞</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;0,900;1,500;1,600&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>
+
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="logo">
+      <img class="logo-mark" src="logo.png"/>
+      kolkas<span class="logo-dot">.</span>bakery
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search our menu…" autocomplete="off">
+        <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the menu">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <a href="#menu" class="btn btn-primary btn-sm">Order Now</a>
+
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO / HOME ============ -->
+<section class="hero" id="home">
+  <svg class="hero-scatter" viewBox="0 0 460 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="410" cy="40" r="6" fill="#9EAB82"/>
+    <circle cx="380" cy="90" r="3" fill="#027264"/>
+    <circle cx="440" cy="120" r="4" fill="#9EAB82"/>
+    <circle cx="360" cy="30" r="2.5" fill="#9EAB82"/>
+    <circle cx="420" cy="180" r="5" fill="#027264"/>
+    <circle cx="330" cy="140" r="3" fill="#9EAB82"/>
+    <circle cx="400" cy="230" r="3.5" fill="#9EAB82"/>
+    <circle cx="290" cy="60" r="4" fill="#027264"/>
+    <circle cx="450" cy="270" r="2.5" fill="#9EAB82"/>
+    <circle cx="250" cy="20" r="3" fill="#9EAB82"/>
+  </svg>
+
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <span class="eyebrow"><i class="fa-solid fa-bread-slice"></i> Premium Bakery</span>
+      <h1>Baked With <em>Honest Ingredients</em> Every Single Morning!</h1>
+      <p class="hero-desc">Bread isn't just food — it's a craft. At kolkas.bakery, every loaf, pastry and cake is shaped by hand and baked in small batches, so every bite feels like the first.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Explore Our Menu <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#about" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="https://placehold.co/700x700/027264/FFFFFF?text=kolkas.bakery" alt="Fresh bakes at kolkas.bakery">
+      </div>
+      <div class="float-badge badge-a">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div><strong>Fast Delivery</strong><span>Fresh to your door</span></div>
+      </div>
+      <div class="float-badge badge-b">
+        <i class="fa-solid fa-leaf"></i>
+        <div><strong>100%</strong><span>Natural Ingredients</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POPULAR PICKS ============ -->
+<section class="popular container">
+  <h2 class="section-title reveal">Our Popular Picks</h2>
+  <p class="section-sub reveal">A few customer favorites, fresh out of the oven today.</p>
+
+  <div class="popular-grid reveal">
+    <div class="product-card">
+      <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+      <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Sourdough" alt="Sourdough Loaf"></div>
+      <h3>Sourdough Loaf</h3>
+      <p>Slow-fermented 24 hours for a crisp crust and airy crumb.</p>
+      <div class="product-footer">
+        <span class="price">$6.50</span>
+        <button class="add-btn" aria-label="Add Sourdough Loaf"><i class="fa-solid fa-plus"></i></button>
+      </div>
+    </div>
+    <div class="product-card">
+      <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+      <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Croissant" alt="Chocolate Croissant"></div>
+      <h3>Chocolate Croissant</h3>
+      <p>Flaky, buttery layers wrapped around rich dark chocolate.</p>
+      <div class="product-footer">
+        <span class="price">$3.75</span>
+        <button class="add-btn" aria-label="Add Chocolate Croissant"><i class="fa-solid fa-plus"></i></button>
+      </div>
+    </div>
+    <div class="product-card">
+      <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+      <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Cupcake" alt="Red Velvet Cupcake"></div>
+      <h3>Red Velvet Cupcake</h3>
+      <p>Classic velvet crumb finished with cream cheese frosting.</p>
+      <div class="product-footer">
+        <span class="price">$3.50</span>
+        <button class="add-btn" aria-label="Add Red Velvet Cupcake"><i class="fa-solid fa-plus"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="features container">
+  <div class="feature-grid reveal">
+    <div class="feature">
+      <span class="feature-icon"><i class="fa-solid fa-wheat-awn"></i></span>
+      <h3>Stone-Milled Flour</h3>
+      <p>We mill and source grain from small local farms for real flavor.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon"><i class="fa-solid fa-mug-hot"></i></span>
+      <h3>A Warm Corner to Linger</h3>
+      <p>Cozy tables and soft light, made for slow mornings.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon"><i class="fa-solid fa-cake-candles"></i></span>
+      <h3>Cakes Made to Order</h3>
+      <p>Tell us the occasion — our bakers design it from scratch.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon"><i class="fa-solid fa-hat-chef"></i></span>
+      <h3>Bakers, Not Machines</h3>
+      <p>Every batch shaped and scored by hand, the old way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT US ============ -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-img reveal">
+      <img src="https://placehold.co/560x700/9EAB82/FFFFFF?text=Our+Bakery" alt="Inside kolkas.bakery">
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow"><i class="fa-solid fa-bread-slice"></i> About Us</span>
+      <h2>About kolkas.bakery</h2>
+      <p>kolkas.bakery started with one dough recipe, one oven, and a stubborn belief that bread should taste like it used to. Today we still measure flour by hand, still proof overnight, and still control every step from mixing to cooling — so nothing reaches your table except what we'd bake for our own family.</p>
+
+      <div class="about-stats">
+        <div class="stat"><h3>10+</h3><p>Years Baking</p></div>
+        <div class="stat"><h3>60+</h3><p>Recipes Perfected</p></div>
+        <div class="stat"><h3>30K+</h3><p>Loaves Sold</p></div>
+        <div class="stat"><h3>4.9</h3><p>Customer Rating</p></div>
+      </div>
+
+      <a href="#menu" class="btn btn-primary">Learn More About Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials container">
+  <div class="center-wrap">
+    <h2 class="section-title reveal">What Our Customers Say</h2>
+  </div>
+  <div class="testimonial-grid reveal">
+    <div class="testimonial-card">
+      <i class="fa-solid fa-quote-left quote-icon"></i>
+      <p>"The bread alone is worth the trip — the crust, the crumb, all of it."</p>
+      <div class="stars">★★★★★</div>
+      <span class="author">— Sarah J.</span>
+    </div>
+    <div class="testimonial-card">
+      <i class="fa-solid fa-quote-left quote-icon"></i>
+      <p>"Ordered a custom cake with two days' notice and it came out flawless."</p>
+      <div class="stars">★★★★★</div>
+      <span class="author">— Michael T.</span>
+    </div>
+    <div class="testimonial-card">
+      <i class="fa-solid fa-quote-left quote-icon"></i>
+      <p>"This is what a real neighborhood bakery should feel like."</p>
+      <div class="stars">★★★★★</div>
+      <span class="author">— Emma R.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="menu-heading center-wrap">
+      <span class="eyebrow center"><i class="fa-solid fa-bread-slice"></i> Our Menu</span>
+      <h2 class="section-title reveal">Explore Our Categories</h2>
+      <p class="section-sub reveal">Browse by category, or use the search icon above to jump straight to what you're craving.</p>
+    </div>
+
+    <div class="category-tabs reveal" id="categoryTabs">
+      <button class="cat-btn active" data-target="cat-1">Breads</button>
+      <button class="cat-btn" data-target="cat-2">Pastries</button>
+      <button class="cat-btn" data-target="cat-3">Cakes</button>
+      <button class="cat-btn" data-target="cat-4">Cupcakes</button>
+      <button class="cat-btn" data-target="cat-5">Cookies</button>
+      <button class="cat-btn" data-target="cat-6">Donuts</button>
+      <button class="cat-btn" data-target="cat-7">Pies &amp; Tarts</button>
+      <button class="cat-btn" data-target="cat-8">Sandwiches</button>
+      <button class="cat-btn" data-target="cat-9">Beverages</button>
+      <button class="cat-btn" data-target="cat-10">Seasonal Specials</button>
+      <button class="cat-btn" data-target="cat-11">Gift Boxes</button>
+    </div>
+
+    <p class="no-results" id="noResults" hidden>No items match your search. Try another keyword.</p>
+
+    <div class="menu-panels" id="menuPanels">
+
+      <!-- 1: Breads -->
+      <div class="menu-panel active" id="cat-1">
+        <h3 class="panel-label">Breads</h3>
+        <div class="menu-grid">
+          <!-- PRODUCT CARD — duplicate this block to add another item -->
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Sourdough" alt="Sourdough Loaf"></div>
+            <h3>Sourdough Loaf</h3>
+            <p>Slow-fermented 24 hours for a crisp crust and airy crumb.</p>
+            <div class="product-footer"><span class="price">$6.50</span><button class="add-btn" aria-label="Add Sourdough Loaf"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Whole+Wheat" alt="Whole Wheat Loaf"></div>
+            <h3>Whole Wheat Loaf</h3>
+            <p>Hearty and wholesome, milled from stone-ground wheat.</p>
+            <div class="product-footer"><span class="price">$5.00</span><button class="add-btn" aria-label="Add Whole Wheat Loaf"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Baguette" alt="French Baguette"></div>
+            <h3>French Baguette</h3>
+            <p>Thin, crisp crust with a light, chewy center.</p>
+            <div class="product-footer"><span class="price">$3.50</span><button class="add-btn" aria-label="Add French Baguette"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2: Pastries -->
+      <div class="menu-panel" id="cat-2">
+        <h3 class="panel-label">Pastries</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Croissant" alt="Butter Croissant"></div>
+            <h3>Butter Croissant</h3>
+            <p>Flaky, buttery layers baked fresh every morning.</p>
+            <div class="product-footer"><span class="price">$3.25</span><button class="add-btn" aria-label="Add Butter Croissant"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Danish" alt="Almond Danish"></div>
+            <h3>Almond Danish</h3>
+            <p>Sweet almond cream wrapped in golden pastry.</p>
+            <div class="product-footer"><span class="price">$3.75</span><button class="add-btn" aria-label="Add Almond Danish"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>5.0</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Cinnamon+Roll" alt="Cinnamon Roll"></div>
+            <h3>Cinnamon Roll</h3>
+            <p>Soft swirl of cinnamon sugar with cream cheese glaze.</p>
+            <div class="product-footer"><span class="price">$4.00</span><button class="add-btn" aria-label="Add Cinnamon Roll"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3: Cakes -->
+      <div class="menu-panel" id="cat-3">
+        <h3 class="panel-label">Cakes</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Chocolate+Cake" alt="Chocolate Fudge Cake"></div>
+            <h3>Chocolate Fudge Cake</h3>
+            <p>Rich layers of dark chocolate and silky ganache.</p>
+            <div class="product-footer"><span class="price">$28.00</span><button class="add-btn" aria-label="Add Chocolate Fudge Cake"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Red+Velvet" alt="Red Velvet Cake"></div>
+            <h3>Red Velvet Cake</h3>
+            <p>Classic velvet crumb with cream cheese frosting.</p>
+            <div class="product-footer"><span class="price">$30.00</span><button class="add-btn" aria-label="Add Red Velvet Cake"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Lemon+Cake" alt="Lemon Drizzle Cake"></div>
+            <h3>Lemon Drizzle Cake</h3>
+            <p>Light sponge soaked in a tangy lemon glaze.</p>
+            <div class="product-footer"><span class="price">$26.00</span><button class="add-btn" aria-label="Add Lemon Drizzle Cake"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4: Cupcakes -->
+      <div class="menu-panel" id="cat-4">
+        <h3 class="panel-label">Cupcakes</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.6</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Vanilla" alt="Vanilla Bean Cupcake"></div>
+            <h3>Vanilla Bean Cupcake</h3>
+            <p>Classic vanilla sponge topped with a buttercream swirl.</p>
+            <div class="product-footer"><span class="price">$3.00</span><button class="add-btn" aria-label="Add Vanilla Bean Cupcake"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Chocolate" alt="Chocolate Cupcake"></div>
+            <h3>Chocolate Cupcake</h3>
+            <p>Deep cocoa sponge with chocolate ganache frosting.</p>
+            <div class="product-footer"><span class="price">$3.00</span><button class="add-btn" aria-label="Add Chocolate Cupcake"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Caramel" alt="Salted Caramel Cupcake"></div>
+            <h3>Salted Caramel Cupcake</h3>
+            <p>Caramel-filled center with a sea salt finish.</p>
+            <div class="product-footer"><span class="price">$3.50</span><button class="add-btn" aria-label="Add Salted Caramel Cupcake"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5: Cookies -->
+      <div class="menu-panel" id="cat-5">
+        <h3 class="panel-label">Cookies</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Choc+Chip" alt="Chocolate Chip Cookie"></div>
+            <h3>Chocolate Chip Cookie</h3>
+            <p>Crisp edges, gooey center, loaded with chocolate chips.</p>
+            <div class="product-footer"><span class="price">$2.25</span><button class="add-btn" aria-label="Add Chocolate Chip Cookie"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.6</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Oatmeal" alt="Oatmeal Raisin Cookie"></div>
+            <h3>Oatmeal Raisin Cookie</h3>
+            <p>Chewy oats and raisins with a hint of cinnamon.</p>
+            <div class="product-footer"><span class="price">$2.25</span><button class="add-btn" aria-label="Add Oatmeal Raisin Cookie"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Double+Choc" alt="Double Chocolate Cookie"></div>
+            <h3>Double Chocolate Cookie</h3>
+            <p>Rich cocoa dough studded with dark chocolate chunks.</p>
+            <div class="product-footer"><span class="price">$2.50</span><button class="add-btn" aria-label="Add Double Chocolate Cookie"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6: Donuts -->
+      <div class="menu-panel" id="cat-6">
+        <h3 class="panel-label">Donuts</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Glazed" alt="Glazed Donut"></div>
+            <h3>Glazed Donut</h3>
+            <p>Light, fluffy classic finished with a sweet glaze.</p>
+            <div class="product-footer"><span class="price">$2.00</span><button class="add-btn" aria-label="Add Glazed Donut"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Choc+Glazed" alt="Chocolate Glazed Donut"></div>
+            <h3>Chocolate Glazed Donut</h3>
+            <p>Soft donut dipped in rich chocolate glaze.</p>
+            <div class="product-footer"><span class="price">$2.25</span><button class="add-btn" aria-label="Add Chocolate Glazed Donut"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.6</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Sprinkle" alt="Strawberry Sprinkle Donut"></div>
+            <h3>Strawberry Sprinkle Donut</h3>
+            <p>Topped with strawberry icing and rainbow sprinkles.</p>
+            <div class="product-footer"><span class="price">$2.50</span><button class="add-btn" aria-label="Add Strawberry Sprinkle Donut"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7: Pies & Tarts -->
+      <div class="menu-panel" id="cat-7">
+        <h3 class="panel-label">Pies &amp; Tarts</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Apple+Pie" alt="Apple Pie Slice"></div>
+            <h3>Apple Pie Slice</h3>
+            <p>Warm spiced apples in a flaky butter crust.</p>
+            <div class="product-footer"><span class="price">$4.50</span><button class="add-btn" aria-label="Add Apple Pie Slice"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Pecan+Tart" alt="Pecan Tart"></div>
+            <h3>Pecan Tart</h3>
+            <p>Buttery shell filled with caramelized pecans.</p>
+            <div class="product-footer"><span class="price">$4.75</span><button class="add-btn" aria-label="Add Pecan Tart"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Lemon+Tart" alt="Lemon Meringue Tart"></div>
+            <h3>Lemon Meringue Tart</h3>
+            <p>Tangy lemon curd under a toasted meringue peak.</p>
+            <div class="product-footer"><span class="price">$4.75</span><button class="add-btn" aria-label="Add Lemon Meringue Tart"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8: Sandwiches -->
+      <div class="menu-panel" id="cat-8">
+        <h3 class="panel-label">Sandwiches</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.6</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Turkey" alt="Turkey and Swiss Sandwich"></div>
+            <h3>Turkey &amp; Swiss Sandwich</h3>
+            <p>Roasted turkey and swiss cheese on fresh-baked bread.</p>
+            <div class="product-footer"><span class="price">$7.50</span><button class="add-btn" aria-label="Add Turkey and Swiss Sandwich"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Caprese" alt="Caprese Sandwich"></div>
+            <h3>Caprese Sandwich</h3>
+            <p>Fresh mozzarella, tomato and basil on ciabatta.</p>
+            <div class="product-footer"><span class="price">$6.75</span><button class="add-btn" aria-label="Add Caprese Sandwich"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Ham+Cheese" alt="Ham and Cheese Croissant"></div>
+            <h3>Ham &amp; Cheese Croissant</h3>
+            <p>Warm ham and melted cheese in a buttery croissant.</p>
+            <div class="product-footer"><span class="price">$7.00</span><button class="add-btn" aria-label="Add Ham and Cheese Croissant"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9: Beverages -->
+      <div class="menu-panel" id="cat-9">
+        <h3 class="panel-label">Beverages</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Iced+Latte" alt="Iced Vanilla Latte"></div>
+            <h3>Iced Vanilla Latte</h3>
+            <p>Smooth espresso, milk and a hint of vanilla.</p>
+            <div class="product-footer"><span class="price">$4.50</span><button class="add-btn" aria-label="Add Iced Vanilla Latte"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Orange+Juice" alt="Fresh Orange Juice"></div>
+            <h3>Fresh Orange Juice</h3>
+            <p>Cold-pressed daily from ripe, seasonal oranges.</p>
+            <div class="product-footer"><span class="price">$3.75</span><button class="add-btn" aria-label="Add Fresh Orange Juice"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.5</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Herbal+Tea" alt="Herbal Tea"></div>
+            <h3>Herbal Tea</h3>
+            <p>A calming blend of hand-selected herbal leaves.</p>
+            <div class="product-footer"><span class="price">$3.00</span><button class="add-btn" aria-label="Add Herbal Tea"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10: Seasonal Specials -->
+      <div class="menu-panel" id="cat-10">
+        <h3 class="panel-label">Seasonal Specials</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Pumpkin+Loaf" alt="Pumpkin Spice Loaf"></div>
+            <h3>Pumpkin Spice Loaf</h3>
+            <p>Warm autumn spices baked into a moist loaf.</p>
+            <div class="product-footer"><span class="price">$5.50</span><button class="add-btn" aria-label="Add Pumpkin Spice Loaf"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.7</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Gingerbread" alt="Gingerbread Cookie"></div>
+            <h3>Gingerbread Cookie</h3>
+            <p>Classic spiced cookie, hand-iced for the season.</p>
+            <div class="product-footer"><span class="price">$2.50</span><button class="add-btn" aria-label="Add Gingerbread Cookie"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.6</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Fruit+Cake" alt="Holiday Fruit Cake"></div>
+            <h3>Holiday Fruit Cake</h3>
+            <p>Rich cake packed with candied fruit and nuts.</p>
+            <div class="product-footer"><span class="price">$32.00</span><button class="add-btn" aria-label="Add Holiday Fruit Cake"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 11: Gift Boxes -->
+      <div class="menu-panel" id="cat-11">
+        <h3 class="panel-label">Gift Boxes</h3>
+        <div class="menu-grid">
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.9</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Pastry+Box" alt="Assorted Pastry Box"></div>
+            <h3>Assorted Pastry Box</h3>
+            <p>A curated mix of our favorite fresh pastries.</p>
+            <div class="product-footer"><span class="price">$18.00</span><button class="add-btn" aria-label="Add Assorted Pastry Box"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>4.8</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/9EAB82/FFFFFF?text=Cookie+Box" alt="Cookie Gift Box"></div>
+            <h3>Cookie Gift Box</h3>
+            <p>A dozen assorted cookies, beautifully packaged.</p>
+            <div class="product-footer"><span class="price">$15.00</span><button class="add-btn" aria-label="Add Cookie Gift Box"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+          <div class="product-card">
+            <span class="rating-badge"><i class="fa-solid fa-star"></i>5.0</span>
+            <div class="product-img"><img src="https://placehold.co/300x300/027264/FFFFFF?text=Hamper" alt="Deluxe Bakery Hamper"></div>
+            <h3>Deluxe Bakery Hamper</h3>
+            <p>Our best breads, cakes and treats in one hamper.</p>
+            <div class="product-footer"><span class="price">$45.00</span><button class="add-btn" aria-label="Add Deluxe Bakery Hamper"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta container">
+  <div class="cta-box reveal">
+    <div class="cta-content">
+      <h2>Hungry for Something Fresh?</h2>
+      <p>Order today and get warm bakes delivered straight to your door.</p>
+      <a href="#menu" class="btn btn-light">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="cta-img">
+      <img src="https://placehold.co/420x420/FFFFFF/027264?text=kolkas.bakery" alt="A selection of fresh bakes">
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo logo-light">kolkas<span class="logo-dot">.</span>bakery</a>
+      <p>Honest bakes, made in small batches, for people who can tell the difference.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Order Now</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#menu">Breads</a></li>
+        <li><a href="#menu">Cakes</a></li>
+        <li><a href="#menu">Pastries</a></li>
+        <li><a href="#menu">Gift Boxes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Shipping &amp; Delivery</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-newsletter">
+      <h4>Newsletter</h4>
+      <p>Get new recipes and seasonal drops in your inbox.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email" id="newsletterEmail">
+        <button type="button" id="newsletterBtn">Subscribe</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 kolkas.bakery. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
